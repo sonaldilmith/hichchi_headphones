@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
 
-author 'Harry Development'
+author 'Sonal Dilmith / Harry Development'
 description 'Best headphone script for fivem servers'
 version '1.3.0'
 
